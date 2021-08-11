@@ -4,4 +4,4 @@ Here we have written down everything you need to both understand the codebase of
 
 # Table of Contents
 
-- [Code of Conduct] — please read this before contributing to the project, thanks.
+- [Code of Conduct](https://github.com/chroline/well_app/wiki/Code-of-Conduct) — please read this before contributing to the project, thanks.
