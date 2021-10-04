@@ -17,3 +17,7 @@ The Well app works best when its users use it continually for 21 days. Why 21 da
 ## Benefits of using the Well app
 
 Once you get into a habit of completing your tasks and activities for each day, you might notice changes to your mindset, happiness, productivity, and overall wellbeing. The activities included in the Well app are purposefully designed to guide your brain into thinking more positively, which can improve many aspects of your life without you even realizing!
+
+---
+
+_**[Read more on the project homepage.](https://projects.colegaw.in/well-app)**_
